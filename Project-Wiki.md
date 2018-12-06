@@ -14,7 +14,7 @@ This Basic Idea of creating website needs a background of front-end and back-end
 
 ### what do you need to learn?
 for front-end, you need to study HTML,CSS,Bootstrap,Javascript and Jquery. for further knowledge and different methods you can look up other frameworks like Angular , React or node.
-for Back-end, you need to study php or any of its framework like (laravel,..etc) and Mysquel. sure there are others but that is the base you need in this section.
+for Back-end, you need to study php or any of its framework like (laravel,..etc) and Mysql. sure there are others but that is the base you need in this section.
 
 ### Kicking off !
 
